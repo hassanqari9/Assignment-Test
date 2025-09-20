@@ -368,7 +368,6 @@ body {
   align-items: center;
   justify-content: center;
   gap: var(--spacing-4xl);
-  padding: 0 var(--spacing-5xl);
 }
 
 .packages-types-container-row:last-child {
@@ -383,13 +382,20 @@ body {
 .header-tab {
   padding: var(--spacing-md) var(--spacing-2xl);
   border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-  font-weight: var(--font-weight-semibold);
-  font-size: var(--font-size-md);
-  letter-spacing: 0.5px;
   text-align: center;
   width: 200px;
   margin: 0 0 0 var(--spacing-xl);
   color: var(--color-white);
+}
+
+.header-tab span:nth-of-type(1) {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-3xl);
+  letter-spacing: 1px;
+}
+.header-tab span:nth-of-type(2) {
+  font-weight: var(--font-weight-normal);
+  font-size: var(font-size-base);
 }
 
 .card {
@@ -483,14 +489,18 @@ body {
 }
 
 /* Package-specific styling */
-.starter-package .header-tab,
-.starter-package .card,
-.starter-package .entry-title,
-.starter-package .benefit-item,
-.starter-package .divider,
+.starter-package .header-tab {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+
+.starter-package .divider {
+  background-color: var(--color-secondary);
+}
+
 .starter-package .price,
-.starter-package .payment-text,
-.starter-package .cta-button {
+.starter-package .payment-text {
   color: var(--color-secondary);
 }
 
@@ -506,14 +516,18 @@ body {
   background-color: var(--color-secondary-dark);
 }
 
-.basic-package .header-tab,
-.basic-package .card,
-.basic-package .entry-title,
-.basic-package .benefit-item,
-.basic-package .divider,
+.basic-package .header-tab {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+
+.basic-package .divider {
+  background-color: var(--color-accent);
+}
+
 .basic-package .price,
-.basic-package .payment-text,
-.basic-package .cta-button {
+.basic-package .payment-text {
   color: var(--color-accent);
 }
 
@@ -529,14 +543,18 @@ body {
   background-color: var(--color-accent-dark);
 }
 
-.deluxe-package .header-tab,
-.deluxe-package .card,
-.deluxe-package .entry-title,
-.deluxe-package .benefit-item,
-.deluxe-package .divider,
+.deluxe-package .header-tab {
+  background-color: var(--color-deluxe);
+  color: var(--color-white);
+}
+
+
+.deluxe-package .divider {
+  background-color: var(--color-deluxe);
+}
+
 .deluxe-package .price,
-.deluxe-package .payment-text,
-.deluxe-package .cta-button {
+.deluxe-package .payment-text {
   color: var(--color-deluxe);
 }
 
@@ -552,14 +570,18 @@ body {
   background-color: var(--color-deluxe-dark);
 }
 
-.premium-package .header-tab,
-.premium-package .card,
-.premium-package .entry-title,
-.premium-package .benefit-item,
-.premium-package .divider,
+.premium-package .header-tab {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+
+.premium-package .divider {
+  background-color: var(--color-primary);
+}
+
 .premium-package .price,
-.premium-package .payment-text,
-.premium-package .cta-button {
+.premium-package .payment-text {
   color: var(--color-primary);
 }
 
@@ -577,6 +599,13 @@ body {
 
 .elite-package .header-tab {
   background-color: var(--color-elite-bg);
+  color: var(--color-white);
+  border: 4.8px solid var(--color-primary);
+  border-bottom: none;
+}
+
+.elite-package .divider {
+  background-color: var(--color-light);
 }
 
 .elite-package .card {
