@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="mega-giveaway" content="mega-giveaway" />
+    <title>Mega Giveaway - Limited Time Offer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Greycliff+CF:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <div class="header-item">
+          <img src="./public/people.png" alt="People icon" />
+          <span class="header-item-text">Limited to 1500 people</span>
+        </div>
+        <div class="header-item">
+          <img src="./public/ticket.png" alt="Ticket icon" />
+          <span class="header-item-text">2x entries for first 500 people</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="banner" aria-label="Main banner">
+        <img src="./public/Banner.jpg" alt="Mega Giveaway Banner" />
+      </section>
+
+      <section id="discounts">
+        <div class="countdown-container">
+          <div class="countdown-text">Hurry, Giveaway Closes In</div>
+          <div class="countdown-display" role="timer" aria-live="polite">
+            <div class="time-unit">
+              <div class="time-circle">
+                <span class="time-number" id="days">00</span>
+              </div>
+              <div class="time-label">Days</div>
+            </div>
+            <div class="separator" aria-hidden="true">:</div>
+            <div class="time-unit">
+              <div class="time-circle">
+                <span class="time-number" id="hours">00</span>
+              </div>
+              <div class="time-label">Hours</div>
+            </div>
+            <div class="separator" aria-hidden="true">:</div>
+            <div class="time-unit">
+              <div class="time-circle">
+                <span class="time-number" id="minutes">00</span>
+              </div>
+              <div class="time-label">Minutes</div>
+            </div>
+            <div class="separator" aria-hidden="true">:</div>
+            <div class="time-unit">
+              <div class="time-circle">
+                <span class="time-number" id="seconds">00</span>
+              </div>
+              <div class="time-label">Seconds</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="unlock-discounts-container">
+          <div class="unlock-discounts-content">
+            <h1 class="unlock-discounts-text">UNLOCK DISCOUNTS</h1>
+            <p class="unlock-discounts-text-small">At 50+ leading horse and country brands</p>
+          </div>
+          <div class="unlock-discounts-logos-container">
+            <img src="./public/FlexibleFit.png" alt="FlexibleFit" class="unlock-discounts-logo" />
+            <img src="./public/Jono&Jono.png" alt="Jono & Jono" class="unlock-discounts-logo" />
+            <img src="./public/Ringers.png" alt="Ringers" class="unlock-discounts-logo" />
+            <img src="./public/LeaderEquine.png" alt="Leader Equine" class="unlock-discounts-logo" />
+            <img src="./public/CenNutrition.png" alt="Cen Nutrition" class="unlock-discounts-logo" />
+            <img src="./public/Ariat.png" alt="Ariat" class="unlock-discounts-logo" />
+            <img src="./public/GregGrant.png" alt="Greg Grant" class="unlock-discounts-logo" />
+          </div>
+          <button class="unlock-discounts-button" type="button">
+            See All Partnered Brands
+          </button>
+        </div>
+      </section>
+
+      <section id="packages">
+        <img src="./public/vector.png" alt="Decorative vector" class="vector-image" />
+
+        <div class="packages-content">
+          <div class="packages-content-header">
+            <button class="packages-button" type="button">Getting started is easy</button>
+            <h2 class="packages-text">PICK YOUR PACKAGES</h2>
+          </div>
+
+          <div class="packages-timer-container">
+            <span class="packages-timer-text">SALE TIMER</span>
+            <div class="countdown-display" role="timer" aria-live="polite">
+              <div class="time-unit">
+                <div class="time-circle">
+                  <span class="time-number" id="days-sale">00</span>
+                </div>
+                <div class="time-label">Days</div>
+              </div>
+              <div class="separator" aria-hidden="true">:</div>
+              <div class="time-unit">
+                <div class="time-circle">
+                  <span class="time-number" id="hours-sale">00</span>
+                </div>
+                <div class="time-label">Hours</div>
+              </div>
+              <div class="separator" aria-hidden="true">:</div>
+              <div class="time-unit">
+                <div class="time-circle">
+                  <span class="time-number" id="minutes-sale">00</span>
+                </div>
+                <div class="time-label">Minutes</div>
+              </div>
+              <div class="separator" aria-hidden="true">:</div>
+              <div class="time-unit">
+                <div class="time-circle">
+                  <span class="time-number" id="seconds-sale">00</span>
+                </div>
+                <div class="time-label">Seconds</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-container">
+            <div class="banner-green">
+              <div class="content-left">
+                <h3 class="main-text">2X ENTRIES<br />NOW LIVE</h3>
+                <p class="sub-text">On Premium & Elite packages</p>
+              </div>
+              <div class="packages-badge">
+                <strong>40</strong> <span>sale packages left</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-container">
+            <div class="banner-brown">
+              <div class="header">
+                <h3 class="main-text">LIMITED TO 1500 PEOPLE</h3>
+                <p class="spots-text">200 spots left</p>
+              </div>
+              <div class="progress-container">
+                <div class="progress-bar" role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="packages-types-container">
+          <div class="packages-types-container-row">
+            <article class="card-container starter-package">
+              <div class="header-tab">STARTER<br />PACKAGE</div>
+              <div class="card">
+                <h3 class="entry-title">1 ENTRY</h3>
+                <ul class="benefits-list">
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>1 week member access to partner discounts</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>1 FREE entry into the draw</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>Support Drought Angels helping farmers in need</span>
+                  </li>
+                </ul>
+                <div class="divider" aria-hidden="true"></div>
+                <div class="price-section">
+                  <div class="price">$19.99</div>
+                  <div class="payment-text">ONCE ONLY PAYMENT</div>
+                </div>
+                <button class="cta-button" type="button">GET ENTRY</button>
+              </div>
+            </article>
+
+            <article class="card-container basic-package">
+              <div class="header-tab">BASIC<br />PACKAGE</div>
+              <div class="card">
+                <h3 class="entry-title">7 ENTRIES</h3>
+                <ul class="benefits-list">
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>1 month access to partner Discounts</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>6 FREE entries into the draw</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>Support Drought Angels helping farmers in need</span>
+                  </li>
+                </ul>
+                <div class="divider" aria-hidden="true"></div>
+                <div class="price-section">
+                  <div class="price">$69.99</div>
+                  <div class="payment-text">ONCE ONLY PAYMENT</div>
+                </div>
+                <button class="cta-button" type="button">GET ENTRIES</button>
+              </div>
+            </article>
+
+            <article class="card-container deluxe-package">
+              <div class="popular-badge" aria-label="Most Popular">
+                <img src="./public/most-popular.svg" alt="Most Popular" class="vector-text" />
+                <img src="./public/vector-clockwise.svg" alt="Most Popular Badge" class="best-value-vector" />
+              </div>
+              <div class="header-tab">DELUXE<br />PACKAGE</div>
+              <div class="card">
+                <h3 class="entry-title">30 ENTRIES</h3>
+                <ul class="benefits-list">
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>6 month member access to partner discounts</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>30 FREE entries into the draw</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>Support Drought Angels helping farmers in need</span>
+                  </li>
+                </ul>
+                <div class="divider" aria-hidden="true"></div>
+                <div class="price-section">
+                  <div class="price">$129.99</div>
+                  <div class="payment-text">ONCE ONLY PAYMENT</div>
+                </div>
+                <button class="cta-button" type="button">GET ENTRIES</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="packages-types-container-row">
+            <article class="card-container premium-package">
+              <div class="best-value-badge" aria-label="Best Value">
+                <img src="./public/best-value.svg" alt="Best Value" class="vector-text" />
+                <img src="./public/vector-clockwise.svg" alt="Best Value Badge" class="popular-vector" />
+              </div>
+              <div class="header-tab">PREMIUM<br />PACKAGE</div>
+              <div class="card">
+                <h3 class="entry-title">100 ENTRIES</h3>
+                <ul class="benefits-list">
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>12 Month member access to partner discounts</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>100 FREE entries into the draw</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>Support Drought Angels helping farmers in need</span>
+                  </li>
+                </ul>
+                <div class="divider" aria-hidden="true"></div>
+                <div class="price-section">
+                  <div class="price">$249.99</div>
+                  <div class="payment-text">ONCE ONLY PAYMENT</div>
+                </div>
+                <button class="cta-button" type="button">GET ENTRIES</button>
+              </div>
+            </article>
+
+            <article class="card-container elite-package">
+              <div class="header-tab">ELITE<br />PACKAGE</div>
+              <div class="card">
+                <h3 class="entry-title">500 ENTRIES</h3>
+                <ul class="benefits-list">
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>12 months access to Partner discounts</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>500 FREE entries into the draw</span>
+                  </li>
+                  <li class="benefit-item">
+                    <div class="checkmark" aria-hidden="true"></div>
+                    <span>Support Drought Angels helping farmers in need</span>
+                  </li>
+                </ul>
+                <div class="divider" aria-hidden="true"></div>
+                <div class="price-section">
+                  <div class="price">$499.99</div>
+                  <div class="payment-text">ONCE ONLY PAYMENT</div>
+                </div>
+                <button class="cta-button" type="button">GET ENTRIES</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="payment-methods-container">
+          <div class="payment-methods-card">
+            <h3 class="payment-methods-title">Instant and secure checkout with</h3>
+            <div class="payment-logos">
+              <div class="payment-logo-row">
+                <img src="./public/apple-pay.png" alt="Apple Pay" />
+                <img src="./public/google-pay.png" alt="Google Pay" />
+                <img src="./public/stripe.png" alt="Stripe" />
+              </div>
+              <div class="payment-logo-row">
+                <img src="./public/paypal.png" alt="PayPal" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
