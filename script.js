@@ -48,47 +48,4 @@ function startTimer() {
 
 document.addEventListener("DOMContentLoaded", function () {
   startTimer();
-
-  const ctaButtons = document.querySelectorAll(".cta-button");
-  ctaButtons.forEach((button) => {
-    button.addEventListener("click", function (e) {
-      e.preventDefault();
-      const originalText = this.textContent;
-      this.textContent = "Processing...";
-      this.disabled = true;
-
-      setTimeout(() => {
-        this.textContent = originalText;
-        this.disabled = false;
-        alert("Payment processing would be implemented here");
-      }, 2000);
-    });
-  });
-
-  const unlockButton = document.querySelector(".unlock-discounts-button");
-  if (unlockButton) {
-    unlockButton.addEventListener("click", function (e) {
-      e.preventDefault();
-      const packagesSection = document.getElementById("packages");
-      if (packagesSection) {
-        packagesSection.scrollIntoView({ behavior: "smooth" });
-      }
-    });
-  }
 });
-
-function debounce(func, wait) {
-  let timeout;
-  return function executedFunction(...args) {
-    const later = () => {
-      clearTimeout(timeout);
-      func(...args);
-    };
-    clearTimeout(timeout);
-    timeout = setTimeout(later, wait);
-  };
-}
-
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = { debounce };
-}
